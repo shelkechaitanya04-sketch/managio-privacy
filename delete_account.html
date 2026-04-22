@@ -1,16 +1,225 @@
-<h1>Managio Account Deletion</h1>
-<p>Users can request deletion of their account and associated data.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Managio - Account Deletion</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #e74c3c;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-top: 30px;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .warning-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #f39c12;
+        }
+        .info-box {
+            background-color: #d1ecf1;
+            border: 1px solid #bee5eb;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+            border-left: 4px solid #17a2b8;
+        }
+        .contact-box {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 30px 0;
+            border: 2px solid #dee2e6;
+        }
+        .contact-info {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        ul, ol {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .deleted-data {
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .retention-info {
+            background-color: #d4edda;
+            border: 1px solid #c3e6cb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        .steps {
+            counter-reset: step-counter;
+        }
+        .steps li {
+            position: relative;
+            padding-left: 40px;
+            margin-bottom: 15px;
+        }
+        .steps li::before {
+            counter-increment: step-counter;
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background-color: #3498db;
+            color: white;
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .last-updated {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        .important {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Managio Account Deletion</h1>
+        
+        <div class="warning-box">
+            <strong><em>Important:</em></strong> Account deletion is permanent and cannot be undone. Once your account is deleted, all associated data will be permanently removed from our systems.
+        </div>
 
-<p>Email: minddreams04@gmail.com</p>
+        <h2>Account Deletion Process</h2>
+        <p>Users can request deletion of their account and associated data at any time. We take account deletion requests seriously and process them promptly.</p>
 
-<p>Subject: Delete My Account</p>
+        <h2>How to Request Account Deletion</h2>
+        
+        <div class="contact-box">
+            <p class="contact-info">Send your deletion request to:</p>
+            <p><strong>Email:</strong> minddreams04@gmail.com</p>
+            <p><strong>Subject:</strong> Delete My Account</p>
+        </div>
 
-<h3>Deleted Data:</h3>
-<ul>
-<li>Profile information</li>
-<li>Customer records</li>
-<li>Business data linked to account</li>
-</ul>
+        <h2>Information Required</h2>
+        <p>To process your deletion request, please include the following information in your email:</p>
+        <ul>
+            <li>Your registered mobile number</li>
+            <li>Your account role (Owner, Employee, or Customer)</li>
+            <li>Reason for deletion (optional)</li>
+            <li>Confirmation that you understand this action is permanent</li>
+        </ul>
 
-<h3>Retention:</h3>
-<p>Some legal/payment records may be retained up to 90 days.</p>
+        <h2>Deletion Process Timeline</h2>
+        
+        <ol class="steps">
+            <li><strong>Request Submission:</strong> Send email with required information</li>
+            <li><strong>Verification:</strong> We verify your identity and account ownership (within 24 hours)</li>
+            <li><strong>Processing:</strong> Account and associated data are marked for deletion</li>
+            <li><strong>Confirmation:</strong> You'll receive confirmation once deletion is complete (within 48 hours)</li>
+        </ol>
+
+        <h2>What Gets Deleted</h2>
+        
+        <div class="deleted-data">
+            <h3>Deleted Data:</h3>
+            <ul>
+                <li><strong>Profile information:</strong> Name, photo, contact details</li>
+                <li><strong>Account credentials:</strong> Login tokens and authentication data</li>
+                <li><strong>Customer records:</strong> Customer profiles and transaction history</li>
+                <li><strong>Business data linked to account:</strong> Employee records, attendance data, payment information</li>
+                <li><strong>App usage data:</strong> Activity logs, preferences, and settings</li>
+                <li><strong>Notification data:</strong> Push notification tokens and message history</li>
+            </ul>
+        </div>
+
+        <h2>Data Retention Policy</h2>
+        
+        <div class="retention-info">
+            <h3>Retention:</h3>
+            <p>Some data may be retained for specific periods due to legal or operational requirements:</p>
+            <ul>
+                <li><strong>Legal/Compliance records:</strong> May be retained up to 90 days</li>
+                <li><strong>Payment transaction records:</strong> May be retained up to 90 days for financial compliance</li>
+                <li><strong>System logs:</strong> Anonymized logs may be retained for security and debugging purposes</li>
+            </ul>
+        </div>
+
+        <h2>What You Should Do Before Deletion</h2>
+        
+        <div class="info-box">
+            <p><strong>Before requesting deletion, please:</strong></p>
+            <ul>
+                <li><span class="important">Download</span> any important data or documents you need</li>
+                <li><span class="important">Settle</span> any pending payments or financial obligations</li>
+                <li><span class="important">Inform</span> your team members if you're a business owner</li>
+                <li><span class="important">Export</span> customer or employee records if needed for your records</li>
+            </ul>
+        </div>
+
+        <h2>Alternative Options</h2>
+        <p>If you're having issues with your account, consider these alternatives before deletion:</p>
+        <ul>
+            <li><strong>Account Suspension:</strong> Temporarily disable your account</li>
+            <li><strong>Data Export:</strong> Request a copy of your data before deletion</li>
+            <li><strong>Role Change:</strong> Switch to a different role with limited access</li>
+            <li><strong>Support Assistance:</strong> Contact support for help with specific issues</li>
+        </ul>
+
+        <h2>Confirmation and Follow-up</h2>
+        <p>After your account is deleted:</p>
+        <ul>
+            <li>You'll receive a final confirmation email</li>
+            <li>Your account will no longer be accessible</li>
+            <li>You'll be removed from all business operations</li>
+            <li>Push notifications will be disabled for your device</li>
+        </ul>
+
+        <h2>Questions or Concerns?</h2>
+        <p>If you have any questions about the account deletion process or need assistance, please don't hesitate to contact us at <strong>minddreams04@gmail.com</strong>.</p>
+
+        <div class="last-updated">
+            <p><strong>Last Updated:</strong> April 22, 2026</p>
+            <p><em>This policy may be updated to reflect changes in our practices or legal requirements.</em></p>
+        </div>
+    </div>
+</body>
+</html>
